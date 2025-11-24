@@ -1,0 +1,26 @@
+/* assets/css/global.css - global site styles */
+:root{
+  --bg:#F8F9FB;
+  --card-bg:#ffffff;
+  --muted:#777777;
+  --accent:#FFCC40;
+  --purple-blob:#9B7AFF;
+  --blue-blob:#B3D4FF;
+  --green-triangle:#6DD07A;
+}
+
+html,body{ height:100%; margin:0; font-family: 'Inter', Arial, sans-serif; background:var(--bg); color:#222; }
+
+@font-face{
+  font-family: 'Inter';
+  src: url("../fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+a { color:#2b6ce6; text-decoration:none; }
+a:hover { text-decoration:underline; }
+
+.hidden{ display:none !important; }
+.center{ display:flex; align-items:center; justify-content:center; }

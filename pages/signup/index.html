@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TaskMaster — Sign Up</title>
+  <link rel="stylesheet" href="../../assets/css/global.css">
+  <link rel="stylesheet" href="../../components/button/button.css">
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="shape circle-outline"></div>
+    <div class="shape purple-blob"></div>
+    <div class="shape blue-blob"></div>
+    <div class="shape yellow-blob"></div>
+    <div class="shape green-triangle"></div>
+    <svg class="shape purple-triangle-outline" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 95,95 5,95" fill="none" stroke="#A98CFF" stroke-width="3"/></svg>
+  </div>
+
+  <main class="page-wrap">
+    <section id="card" class="card signup-mode signup-active" aria-labelledby="title">
+      <div class="logo" style="width:82px;height:83px;margin:0 auto;">
+        <img src="../../assets/images/logo-mark.svg" alt="logo" width="82" height="83" style="display:block;margin:0 auto;">
+      </div>
+
+      <h2 id="title">Join TaskMaster</h2>
+      <p id="subtitle">Create an account to boost your productivity</p>
+
+      <div class="tabs" role="tablist" aria-label="Auth Tabs">
+        <button id="tab-login" class="tab" aria-selected="false">Login</button>
+        <button id="tab-signup" class="tab active" aria-selected="true">Sign Up</button>
+        <div id="tab-indicator" class="tab-indicator"></div>
+      </div>
+
+      <form id="form-signup" class="form" autocomplete="off">
+        <label class="label">Full Name*</label>
+        <input id="signup-name" class="input" type="text" placeholder="Not Me" required>
+
+        <label class="label">Email Address*</label>
+        <input id="signup-email" class="input" type="email" placeholder="not@yopmail.com" required>
+
+        <label class="label">Password*</label>
+        <input id="signup-password" class="input" type="password" placeholder="Minimum 6 characters" minlength="6" required>
+
+        <p class="note">Password must be at least 6 characters long</p>
+
+        <div class="row">
+          <button type="button" class="btn help" style="width:195px;height:50px;">Help?</button>
+          <button id="create-btn" type="submit" class="btn primary" style="width:199px;height:50px;">Creating...</button>
+        </div>
+      </form>
+
+      <p class="footer">By continuing, you agree to our <a href="#">Terms of Service</a> & <a href="#">Privacy Policy</a></p>
+      <p class="copyright">© 2024 TaskMaster | Made for University Students</p>
+    </section>
+  </main>
+
+  <script src="../../assets/js/global.js"></script>
+  <script src="../../components/button/button.js"></script>
+  <script src="signup.js"></script>
+</body>
+</html>

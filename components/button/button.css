@@ -1,0 +1,4 @@
+/* components/button/button.css */
+.btn{ border:none; border-radius:8px; cursor:pointer; font-weight:700; font-size:15px; padding:12px 18px; }
+.btn.help{ background:#F0F0F6; color:#222; }
+.btn.primary{ background:var(--accent); color:#111; }

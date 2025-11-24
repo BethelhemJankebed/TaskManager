@@ -1,0 +1,27 @@
+/* signup.css */
+:root{ --accent:#FFCC40; --purple-blob:#9B7AFF; --blue-blob:#B3D4FF; --green-triangle:#6DD07A; --muted:#777777; }
+.page-wrap{ min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px; box-sizing:border-box; }
+.card{ background:#fff; border-radius:16px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); padding:24px; text-align:center; position:relative; overflow:visible; }
+.card.signup-mode{ width:453px; height:736px; }
+#title{ margin:10px 0 6px; font-size:22px; }
+#subtitle{ margin:0 0 16px; color:var(--muted); font-size:14px; }
+.tabs{ position:relative; margin:10px auto; border-radius:10px; background:#EFEFF2; display:flex; align-items:center; justify-content:space-between; padding:5px; box-sizing:border-box; width:404px; height:40px; }
+.tab{ flex:1; background:transparent; border:none; padding:6px 12px; cursor:pointer; font-weight:600; z-index:2; }
+.tab.active{ color:#222; }
+.tab-indicator{ position:absolute; top:5px; width:198px; height:30px; background:white; border-radius:8px; box-shadow: 0 4px 8px rgba(0,0,0,0.06); z-index:1; transition:left 220ms ease, right 220ms ease; pointer-events:none; }
+.card.signup-active .tab-indicator{ right:6px; left:auto; }
+.card.login-active .tab-indicator{ left:6px; right:auto; }
+.form{ width:100%; margin-top:16px; padding:0 8px; box-sizing:border-box; text-align:left; }
+.label{ display:block; font-weight:700; margin:6px 0 6px; font-size:14px; }
+.input{ width:403px; height:50px; max-width:100%; padding:10px; border-radius:8px; border:1px solid #D6D6E0; background:#F4F5F8; box-sizing:border-box; font-size:14px; margin-bottom:10px; }
+.note{ margin:6px 8px 12px; font-size:12px; color:var(--muted); }
+.row{ display:flex; justify-content:space-between; gap:8px; margin-top:8px; }
+/* shapes */
+.bg .circle-outline{ width:70px; height:70px; border-radius:50%; border:6px solid rgba(163,212,255,0.6); left:24px; top:24px; position:absolute; }
+.bg .purple-blob{ width:280px; height:220px; left:-40px; top:150px; background:var(--purple-blob); border-radius:50%; filter:blur(40px); position:absolute; opacity:0.65; }
+.bg .blue-blob{ width:120px; height:120px; left:20px; top:360px; background:var(--blue-blob); border-radius:50%; filter:blur(26px); position:absolute; opacity:0.55; }
+.bg .yellow-blob{ width:140px; height:140px; right:36px; top:40px; background:#FFE9A8; border-radius:50%; filter:blur(36px); position:absolute; opacity:0.8; }
+.bg .green-triangle{ width:0; height:0; right:20px; top:36px; position:absolute; border-left:60px solid transparent; border-right:60px solid transparent; border-bottom:100px solid var(--green-triangle); transform: rotate(-8deg); animation: float 4s ease-in-out infinite; }
+.bg .purple-triangle-outline{ width:120px; height:120px; right:40px; top:170px; position:absolute; transform: rotate(6deg); opacity:0.9; }
+@keyframes float{ 0%{ transform: translateY(0) rotate(-8deg);}50%{ transform: translateY(-8px) rotate(-8deg);}100%{ transform: translateY(0) rotate(-8deg);} }
+.footer{ font-size:12px; color:var(--muted); margin-top:18px; text-align:center; }
